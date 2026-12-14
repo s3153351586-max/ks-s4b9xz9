@@ -1,7 +1,7 @@
 {
   "version": "v4.2",
-  "published_at": "2026-12-13T18:50:38.010502+08:00",
-  "cloud_timestamp": "2026-12-13T10:50:32.626129",
+  "published_at": "2026-12-14T19:36:17.330272+08:00",
+  "cloud_timestamp": "2026-12-14T11:36:14.383875",
   "cloud_ok_stream": 1,
   "cloud_total_stream": 1,
   "cloud_ok_list": 3,
@@ -38,7 +38,7 @@
     "alarms_total": 0,
     "suppressed_total": 0,
     "pending_total": 0,
-    "first_run_at": "2026-12-13T18:50:38.010492+08:00",
+    "first_run_at": "2026-12-14T19:36:17.330263+08:00",
     "push_successes": 0,
     "push_failures": 0,
     "push_last_error": null
