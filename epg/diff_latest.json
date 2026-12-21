@@ -1,6 +1,6 @@
 {
   "version": "r18",
-  "generated_at": "2026-12-20T10:51:59.462915+08:00",
+  "generated_at": "2026-12-21T11:09:29.931205+08:00",
   "normalization_rule": "strip-query+strip-trailing-slash",
   "epg_stage": "ok",
   "epg_ok": true,
